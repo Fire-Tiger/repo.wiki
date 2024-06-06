@@ -1,3 +1,5 @@
+[toc]
+
 Welcome to the repo wiki!
 
 # Head 1
